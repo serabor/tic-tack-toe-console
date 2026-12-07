@@ -1,2 +1,2 @@
 # tic-tack-toe-console
-console tick-tack-toe for C++
+консольные крестики нолики на С++
